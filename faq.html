@@ -3,154 +3,113 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>FAQ | Budget.</title>
-  <meta name="description" content="Frequently asked questions about Budget." />
-  <style>
-    :root {
-      --bg: #f7fafc;
-      --surface: #ffffff;
-      --text: #0f172a;
-      --muted: #475569;
-      --border: #d8e2ef;
-      --accent: #0b7f7d;
-      --shadow: 0 10px 22px rgba(15, 23, 42, 0.06);
-    }
-
-    * { box-sizing: border-box; }
-
-    body {
-      margin: 0;
-      font-family: "Avenir Next", "Segoe UI", sans-serif;
-      color: var(--text);
-      background: linear-gradient(180deg, #ecfdf8 0%, #f7fafc 24%, #eff6ff 100%);
-      line-height: 1.6;
-    }
-
-    .wrap {
-      width: min(920px, calc(100% - 2rem));
-      margin: 2rem auto 3rem;
-    }
-
-    .back {
-      color: var(--accent);
-      text-decoration: none;
-      font-weight: 600;
-      font-size: 0.95rem;
-    }
-
-    .panel {
-      margin-top: 0.9rem;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 18px;
-      box-shadow: var(--shadow);
-      padding: clamp(1.2rem, 2.7vw, 2rem);
-    }
-
-    h1 {
-      margin: 0;
-      font-size: clamp(1.7rem, 4vw, 2.4rem);
-    }
-
-    .subtitle {
-      margin: 0.5rem 0 1.2rem;
-      color: var(--muted);
-      max-width: 68ch;
-    }
-
-    .qa {
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      background: #fcfeff;
-      padding: 1rem;
-      margin-bottom: 0.8rem;
-    }
-
-    .qa h2 {
-      margin: 0 0 0.4rem;
-      font-size: 1.05rem;
-    }
-
-    .qa p {
-      margin: 0;
-      color: #203045;
-    }
-
-    .links {
-      margin-top: 1rem;
-      display: flex;
-      gap: 1rem;
-      flex-wrap: wrap;
-    }
-
-    .links a {
-      color: var(--accent);
-      text-decoration: none;
-      font-weight: 600;
-    }
-
-    .foot {
-      margin-top: 1rem;
-      color: var(--muted);
-      font-size: 0.94rem;
-    }
-  </style>
+  <meta name="color-scheme" content="light dark" />
+  <title>FAQ | Budget - Spending Tracker</title>
+  <meta name="description" content="Answers about Budget spending, recurring expenses, custom budget periods, widgets and Apple Watch. Includes version 1.5 preview guidance." />
+  <link rel="icon" type="image/png" href="icon.png" />
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <main class="wrap">
-    <a class="back" href="index.html">&larr; Back to Budget.</a>
-
-    <section class="panel">
-      <h1>FAQ</h1>
-      <p class="subtitle">
-        Budget. is a simple spending tracker. You can quickly add spendings, review day/week/month lists,
-        analyze charts, and view totals by category.
-      </p>
-
-      <article class="qa">
-        <h2>What does Budget. do?</h2>
-        <p>
-          Budget. helps you track spendings and understand where your money goes using timeline views,
-          charts, and category summaries.
-        </p>
-      </article>
-
-      <article class="qa">
-        <h2>Is my data stored in the cloud?</h2>
-        <p>
-          No. Budget. is local-first and stores spending data on your device.
-        </p>
-      </article>
-
-      <article class="qa">
-        <h2>Can I remove entries?</h2>
-        <p>
-          Yes. You can delete spending entries directly in the app.
-        </p>
-      </article>
-
-      <article class="qa">
-        <h2>Can I see spending trends over time?</h2>
-        <p>
-          Yes. Use chart view for monthly trends and switch between day, week, and month timeline views.
-        </p>
-      </article>
-
-      <article class="qa">
-        <h2>How can I get support?</h2>
-        <p>
-          Open the <a href="support.html">Support page</a> and use the Contact Support button.
-        </p>
-      </article>
-
-      <div class="links">
-        <a href="privacy.html">Privacy Policy</a>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Budget home">
+        <img src="icon.png" alt="" width="40" height="40" />
+        <span>Budget</span>
+      </a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="index.html">Overview</a>
+        <a href="faq.html" aria-current="page">FAQ</a>
         <a href="support.html">Support</a>
-        <a href="changelog.html">Changelog</a>
-      </div>
-
-      <p class="foot">© 2026 MEDET TLEUGABYLULY LIMITED. All rights reserved.</p>
+        <a href="changelog.html">Updates</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="document container">
+    <p class="eyebrow">Help with Budget</p>
+    <h1>A little clarity.</h1>
+    <p class="lede">Quick answers about everyday spending, regular bills, and keeping your budget in view.</p>
+    <aside class="notice" aria-label="Version 1.5 preview">
+      <p><strong>Version 1.5 preview.</strong> This guide describes the redesigned app submitted to Apple on <time datetime="2026-12-04">4 December 2026</time>. Its last confirmed status is Waiting for Review; availability is not yet confirmed. <a href="changelog.html">See the update notes</a>.</p>
+    </aside>
+    <section class="faq-list" aria-label="Frequently asked questions">
+      <details open>
+        <summary>What can I do with Budget?</summary>
+        <p>Budget - Spending Tracker helps you log expenses and plan a monthly budget. Home shows your current period, spending and available money. Activity holds your expense history. Insights shows daily spending and category breakdowns. All three tabs follow the period you select.</p>
+      </details>
+      <details>
+        <summary>How do I add, edit or delete an expense?</summary>
+        <p>Tap Add Expense, enter an amount with the built-in keypad, choose from 18 categories, and select a date. You can add a note before saving. Tap a saved expense in Home or Activity to edit or delete it.</p>
+      </details>
+      <details>
+        <summary>Can my budget month start on payday?</summary>
+        <p>Yes. In Settings, choose a monthly budget and a start day from 1 to 31. A start day of 25 gives you a period from the 25th through the 24th of the following month. For days 29–31, shorter months use their last available day. Tap the period selector to browse earlier periods.</p>
+      </details>
+      <details>
+        <summary>Can I track expenses without a budget limit?</summary>
+        <p>Yes. Leave the monthly budget blank in Settings to track spending without a limit. Your expense history, charts and category breakdowns remain available.</p>
+      </details>
+      <details id="recurring" open>
+        <summary>How do I set up recurring expenses?</summary>
+        <p>Open Recurring expenses from Home or Settings. Add a name, amount, category, first payment date and frequency: weekly, every two weeks, monthly or yearly. A first payment date in the past also records payments that are already due.</p>
+      </details>
+      <details>
+        <summary>Are recurring bills included in my monthly budget?</summary>
+        <p>Yes. Your monthly budget is the total limit, including regular bills. Budget reserves all recurring payments scheduled within the selected period. With a $1,500 budget and four weekly rent payments of $300, $1,200 is committed to rent and $300 is left for other spending before any other expenses.</p>
+        <p>When a payment becomes due, it moves into actual spending and the upcoming reserve falls by the same amount. It is not deducted twice. Your daily allowance accounts for upcoming payments too.</p>
+      </details>
+      <details>
+        <summary>Why does a weekly expense sometimes count five times?</summary>
+        <p>Budget counts the actual payment dates within your budget period. A weekly schedule can have four or five payments in a monthly period; it is not estimated as four payments every month. The same date-based rule applies to payments every two weeks.</p>
+      </details>
+      <details>
+        <summary>What happens when I change, pause or remove a recurring expense?</summary>
+        <p>Schedule changes apply from tomorrow and preserve expenses already recorded. You can edit a schedule, pause and resume it, or remove future payments. If you delete an individual recorded payment, Budget will not recreate that payment.</p>
+      </details>
+      <details>
+        <summary>What do the charts show?</summary>
+        <p>Insights uses saved expenses for the selected budget period, with daily spending and totals by category. Recurring spending is highlighted in blue. The current period includes days through today; earlier periods show the whole period, including days with no spending.</p>
+      </details>
+      <details>
+        <summary>Does changing currency convert my saved amounts?</summary>
+        <p>No. The currency choice changes denomination labels only. It does not perform an exchange-rate conversion or change saved amounts. Choose the label that matches the amounts you enter.</p>
+      </details>
+      <details>
+        <summary>How do I change appearance and save my settings?</summary>
+        <p>Open Settings and choose System, Light or Dark appearance. Currency, start-day and appearance choices save automatically, as do valid monthly budget edits. Close Settings when you are finished; there is no separate Done button.</p>
+      </details>
+      <details>
+        <summary>How do the Home Screen widgets stay up to date?</summary>
+        <p>Open Budget once, then add a small or medium Budget widget from the iPhone widget gallery. Widgets need iOS 17 or later. They show the last saved phone data, including the synced budget period, spending, and money left or over budget.</p>
+        <p>Saved recurring payments update totals as they fall due within that synced period. The timestamp remains the last phone sync. Open Budget to refresh saved data or begin a new period. Tap a widget to open expense entry.</p>
+      </details>
+      <details>
+        <summary>How does Budget work on Apple Watch?</summary>
+        <p>Apple Watch requires a paired iPhone and watchOS 10 or later. Open Budget on your iPhone first to sync the currency, categories and current budget period. The Watch shows saved totals, including recurring payments as they fall due within that period.</p>
+        <p>Expenses added on the Watch stay in a local pending queue until you open Budget on the paired iPhone and it saves them. Pending entries are not included in Watch totals. Open the phone app to finish syncing and refresh the saved data.</p>
+      </details>
+      <details>
+        <summary>Do I need an account or a bank connection?</summary>
+        <p>No. Budget stores expense history on your devices and does not require an account, bank connection or cloud backend. Read the <a href="privacy.html">Privacy Policy</a> for data-handling details.</p>
+      </details>
+      <details>
+        <summary>Where can I get more help or read the terms?</summary>
+        <p>Visit <a href="support.html">Support</a> to contact the developer. The <a href="terms.html">Terms of Use</a>, <a href="privacy.html">Privacy Policy</a> and <a href="changelog.html">update notes</a> are available without signing in.</p>
+      </details>
     </section>
+    <p><a class="button button-secondary" href="support.html">Contact support</a></p>
   </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 MEDET TLEUGABYLULY LIMITED.</p>
+      <nav class="footer-links" aria-label="Legal and support">
+        <a href="faq.html">FAQ</a>
+        <a href="support.html">Support</a>
+        <a href="privacy.html">Privacy policy</a>
+        <a href="terms.html">Terms of use</a>
+        <a href="changelog.html">Updates</a>
+      </nav>
+    </div>
+  </footer>
 </body>
 </html>
