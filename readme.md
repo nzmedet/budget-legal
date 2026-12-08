@@ -34,7 +34,7 @@ GitHub Pages publishes this repository from the root of `main`. Merge or push th
 
 ## Release wording
 
-The website currently previews version **1.5.0, build 13**, submitted to App Review on **4 December 2026**. The last confirmed status was **Waiting for Review**. Do not change the preview wording to “available” until public release has been verified.
+Budget 1.5.0 is available on the App Store.
 
 The app repository’s `store.config.json` and `docs/release-1.5.0.md` are the source of truth for feature descriptions, screenshot selection and submission status. Keep the FAQ, support notice and changelog consistent when the release status changes. Screenshots contain synthetic example data.
 
