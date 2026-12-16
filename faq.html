@@ -1,22 +1,20 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="color-scheme" content="light dark" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08090b">
   <title>FAQ | Budget - Spending Tracker</title>
-  <meta name="description" content="Answers about Budget spending, recurring expenses, custom budget periods, widgets and Apple Watch. Includes version 1.5.0 guidance." />
-  <link rel="icon" type="image/png" href="icon.png" />
-  <link rel="stylesheet" href="style.css" />
+  <meta name="description" content="Set up a coffee shortcut, choose what saves automatically and manage your categories in Budget 1.6.0. Get help with recurring bills, widgets and Apple Watch.">
+  <link rel="canonical" href="https://tsx.nz/budget-legal/faq.html">
+  <link rel="icon" type="image/png" href="icon.png">
+  <link rel="stylesheet" href="style.css?v=1.6.0">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="index.html" aria-label="Budget home">
-        <img src="icon.png" alt="" width="40" height="40" />
-        <span>Budget</span>
-      </a>
+      <a class="brand" href="index.html" aria-label="Budget home"><img src="icon.png" width="40" height="40" alt=""><span>Budget</span></a>
       <nav class="nav" aria-label="Main navigation">
         <a href="index.html">Overview</a>
         <a href="faq.html" aria-current="page">FAQ</a>
@@ -25,89 +23,114 @@
       </nav>
     </div>
   </header>
-  <main id="main" class="document container">
-    <p class="eyebrow">Help with Budget</p>
-    <h1>A little clarity.</h1>
-    <p class="lede">Quick answers about everyday spending, regular bills, and keeping your budget in view.</p>
-    <aside class="notice" aria-label="Release status">
-      <p><strong>Budget 1.5.0 is available on the App Store.</strong> <a href="changelog.html">See the update notes</a>.</p>
-    </aside>
+  <main id="main" class="document container prose">
+    <p class="eyebrow blue">Budget help</p>
+    <h1>Frequently asked questions</h1>
+    <p class="lede">Start with a shortcut or look up how Budget works out what’s left to spend.</p>
+    <aside class="notice" aria-label="Release status"><p><strong>Budget 1.6.0 preview</strong> · Awaiting App Store review. The current release is 1.5.0. <a href="changelog.html#version-1-6">See what’s changing</a>.</p></aside>
+    <nav class="jump-links" aria-label="Help topics">
+      <a href="#shortcuts">Shortcuts</a><a href="#auto-save">Auto-save</a><a href="#categories">Categories</a>
+      <a href="#budget">Budget period</a><a href="#recurring">Bills</a><a href="#devices">Widgets and Watch</a>
+    </nav>
     <section class="faq-list" aria-label="Frequently asked questions">
-      <details open>
-        <summary>What can I do with Budget?</summary>
-        <p>Budget - Spending Tracker helps you log expenses and plan a monthly budget. Home shows your current period, spending and available money. Activity holds your expense history. Insights shows daily spending and category breakdowns. All three tabs follow the period you select.</p>
+      <details id="shortcuts" open>
+        <summary>How do I set up “Morning coffee” in Shortcuts?</summary>
+        <ol>
+          <li>Open Budget 1.6.0 once on your iPhone or iPad.</li>
+          <li>In Shortcuts, tap <strong>+</strong>, search for <strong>Budget</strong> and choose <strong>Add Expense</strong>.</li>
+          <li>Set Amount to <strong>5.50</strong>, choose <strong>Coffee</strong> and add an optional note like “Flat white”.</li>
+          <li>Name the shortcut <strong>Morning coffee</strong> and save it. Tap it to record a purchase, or ask Siri to run “Morning coffee”.</li>
+        </ol>
+        <p>Budget opens and saves the expense in your selected currency by default. If the price changes each time, set Amount to <strong>Ask Each Time</strong>. <a href="screenshots/v1.6/shortcuts.png">View the example shortcut</a>.</p>
+      </details>
+      <details>
+        <summary>Can I ask Siri to add an expense?</summary>
+        <p>Say “Add expense in Budget” to open the expense form. For a specific amount and category, save a personal shortcut with those details and ask Siri to run it by name. The built-in phrase does not extract an amount and category from a sentence.</p>
+      </details>
+      <details id="auto-save" open>
+        <summary>How do I review expenses before they save?</summary>
+        <p>In Budget 1.6.0, open <strong>Settings → Auto-save expenses</strong>. <strong>Apple Shortcuts</strong> and <strong>Deep links</strong> are both on by default. Turn off either switch to review entries from that source and tap Save yourself.</p>
+        <p>A shortcut needs a positive amount and a visible category to save automatically. Missing, invalid or hidden categories open the form for review. If a saved shortcut stops working after a rename, choose the category again in Shortcuts.</p>
+        <p>If you already have an expense open for editing, Budget keeps your draft. Finish it before running the shortcut again.</p>
+      </details>
+      <details id="links" open>
+        <summary>Can a link from a website or app add an expense?</summary>
+        <p>Yes. With <strong>Deep links</strong> on, opening a valid prefilled <code>budget://add</code> link can save an expense without a second confirmation. Only open expense links you trust. Turn the switch off if you want to check every link first.</p>
+        <p>For example, <code>budget://add?amount=7.75&amp;category=Bakery</code> records 7.75 in your chosen currency. Budget adds Bakery to Settings when you save if it’s new. A hidden category stays hidden. A prefilled expense without a category uses <strong>Unknown</strong>.</p>
+        <p>A bare <code>budget://add</code> link opens the normal form, as does tapping a Budget widget. You can edit or delete a saved entry in Activity.</p>
+      </details>
+      <details id="categories" open>
+        <summary>Can I rename, reorder or hide a category?</summary>
+        <p>In 1.6.0, go to <strong>Settings → Categories</strong>. Choose <strong>Add category</strong> to set a name and icon. Tap a name to edit it. The new name and icon also appear on past expenses.</p>
+        <p>Choose <strong>Reorder</strong> and move your most-used category to the top. The first visible category is the default for new phone entries.</p>
+        <p>Switch a category off to hide it from new expense and bill choices, Apple Watch and Shortcuts. Past expenses and existing schedules keep it. Switch it back on at any time. Keep at least one category visible.</p>
       </details>
       <details>
         <summary>How do I add, edit or delete an expense?</summary>
-        <p>Tap Add Expense, enter an amount with the built-in keypad, choose from 18 categories, and select a date. You can add a note before saving. Tap a saved expense in Home or Activity to edit or delete it.</p>
+        <p>Tap <strong>+</strong> on Home. Enter the amount, choose a category and date, and add an optional note. Tap Save. To change or delete a saved expense, tap it on Home or find it in Activity.</p>
+      </details>
+      <details id="budget" open>
+        <summary>Should my budget start on payday or on the first?</summary>
+        <p>Choose the cycle that helps you plan. In <strong>Settings → Starts on</strong>, choose Day 1 to compare calendar months. If you’re paid monthly on the 15th, Day 15 groups 15 December through 14 January into one period.</p>
+        <p>For days 29 to 31, shorter months use their last available day. Changing your start day leaves scheduled bill dates in place. Use the period selector to review earlier months.</p>
       </details>
       <details>
-        <summary>Can my budget month start on payday?</summary>
-        <p>Yes. In Settings, choose a monthly budget and a start day from 1 to 31. A start day of 25 gives you a period from the 25th through the 24th of the following month. For days 29–31, shorter months use their last available day. Tap the period selector to browse earlier periods.</p>
-      </details>
-      <details>
-        <summary>Can I track expenses without a budget limit?</summary>
-        <p>Yes. Leave the monthly budget blank in Settings to track spending without a limit. Your expense history, charts and category breakdowns remain available.</p>
+        <summary>Can I track spending without setting a limit?</summary>
+        <p>Yes. Leave <strong>Monthly budget</strong> blank in Settings. You can still log expenses, search Activity and compare spending in Insights.</p>
       </details>
       <details id="recurring" open>
         <summary>How do I set up recurring expenses?</summary>
-        <p>Open Recurring expenses from Home or Settings. Add a name, amount, category, first payment date and frequency: weekly, every two weeks, monthly or yearly. A first payment date in the past also records payments that are already due.</p>
+        <p>Open <strong>Recurring expenses</strong> from Home or Settings. Tap <strong>+</strong>, then enter the amount, name, category, repeat interval and first payment date. Choose weekly, every two weeks, monthly or yearly. A past start date also records payments already due.</p>
+        <p><a href="screenshots/v1.6/add-recurring.png">See a $35 fortnightly example</a>.</p>
       </details>
       <details>
-        <summary>Are recurring bills included in my monthly budget?</summary>
-        <p>Yes. Your monthly budget is the total limit, including regular bills. Budget reserves all recurring payments scheduled within the selected period. With a $1,500 budget and four weekly rent payments of $300, $1,200 is committed to rent and $300 is left for other spending before any other expenses.</p>
-        <p>When a payment becomes due, it moves into actual spending and the upcoming reserve falls by the same amount. It is not deducted twice. Your daily allowance accounts for upcoming payments too.</p>
+        <summary>What do Total, Paid and Reserved mean?</summary>
+        <p><strong>Total</strong> includes all scheduled payments in the selected period. <strong>Paid</strong> covers payments Budget has recorded in Activity on their due dates. <strong>Reserved</strong> covers the ones still to come.</p>
+        <p>For example, $630 paid plus $1,250 reserved makes $1,880 in recurring expenses. Budget includes the full $1,880 when working out your balance and daily allowance. When a bill falls due, it moves from Reserved to Paid without a second deduction.</p>
+        <p>Budget tracks a schedule. It cannot send a payment or confirm that your bank processed it.</p>
       </details>
       <details>
         <summary>Why does a weekly expense sometimes count five times?</summary>
-        <p>Budget counts the actual payment dates within your budget period. A weekly schedule can have four or five payments in a monthly period; it is not estimated as four payments every month. The same date-based rule applies to payments every two weeks.</p>
+        <p>Budget counts the actual payment dates within your period. Four weekly rent payments of $300 use $1,200. A period with five payments uses $1,500. The same date-based rule applies to fortnightly expenses.</p>
       </details>
       <details>
-        <summary>What happens when I change, pause or remove a recurring expense?</summary>
-        <p>Schedule changes apply from tomorrow and preserve expenses already recorded. You can edit a schedule, pause and resume it, or remove future payments. If you delete an individual recorded payment, Budget will not recreate that payment.</p>
+        <summary>What if I change, pause or remove a schedule?</summary>
+        <p>Changes to an existing schedule apply from tomorrow. You can edit, pause, resume or remove future payments while keeping recorded expenses. If you delete a recorded payment, Budget won’t recreate it.</p>
       </details>
       <details>
         <summary>What do the charts show?</summary>
-        <p>Insights uses saved expenses for the selected budget period, with daily spending and totals by category. Recurring spending is highlighted in blue. The current period includes days through today; earlier periods show the whole period, including days with no spending.</p>
+        <p>Insights shows saved expenses by day and category for the selected period. Blue marks recorded recurring spending. The current period runs through today. Past periods include all days, even those with no spending.</p>
       </details>
       <details>
-        <summary>Does changing currency convert my saved amounts?</summary>
-        <p>No. The currency choice changes denomination labels only. It does not perform an exchange-rate conversion or change saved amounts. Choose the label that matches the amounts you enter.</p>
+        <summary>How do I change the currency or appearance?</summary>
+        <p>Choose <strong>Currency</strong> in Settings to change the label. Saved amounts stay the same and no exchange rate is applied. Under <strong>Theme</strong>, choose System, Light or Dark. Valid changes save automatically.</p>
+      </details>
+      <details id="devices" open>
+        <summary>How do widgets and Apple Watch show recurring bills?</summary>
+        <p>In 1.6.0, blue covers both recorded and reserved recurring expenses. The other solid segment shows everyday spending. The rest of the bar shows what’s left. Without a monthly limit, you’ll see period spending instead.</p>
+        <p>Open Budget on your iPhone once, then add a small or medium Home Screen widget on iOS 17 or later. Tap the widget to open expense entry. The widget uses the last saved period and can update scheduled totals as bills fall due. Open Budget to refresh the data or start a new period.</p>
       </details>
       <details>
-        <summary>How do I change appearance and save my settings?</summary>
-        <p>Open Settings and choose System, Light or Dark appearance. Currency, start-day and appearance choices save automatically, as do valid monthly budget edits. Close Settings when you are finished; there is no separate Done button.</p>
+        <summary>Why is my Apple Watch expense still pending?</summary>
+        <p>Budget on Apple Watch needs a paired iPhone and watchOS 10 or later. Open Budget on your iPhone to share the current period, currency and categories. New Watch entries stay on the Watch until your phone saves them and confirms receipt. Pending entries are excluded from the displayed balance.</p>
+        <p>Open Budget on both devices while connected to finish syncing. Check Activity on your phone before entering the same expense again.</p>
       </details>
       <details>
-        <summary>How do the Home Screen widgets stay up to date?</summary>
-        <p>Open Budget once, then add a small or medium Budget widget from the iPhone widget gallery. Widgets need iOS 17 or later. They show the last saved phone data, including the synced budget period, spending, and money left or over budget.</p>
-        <p>Saved recurring payments update totals as they fall due within that synced period. The timestamp remains the last phone sync. Open Budget to refresh saved data or begin a new period. Tap a widget to open expense entry.</p>
-      </details>
-      <details>
-        <summary>How does Budget work on Apple Watch?</summary>
-        <p>Apple Watch requires a paired iPhone and watchOS 10 or later. Open Budget on your iPhone first to sync the currency, categories and current budget period. The Watch shows saved totals, including recurring payments as they fall due within that period.</p>
-        <p>Expenses added on the Watch stay in a local pending queue until you open Budget on the paired iPhone and it saves them. Pending entries are not included in Watch totals. Open the phone app to finish syncing and refresh the saved data.</p>
-      </details>
-      <details>
-        <summary>Do I need an account or a bank connection?</summary>
-        <p>No. Budget stores expense history on your devices and does not require an account, bank connection or cloud backend. Read the <a href="privacy.html">Privacy Policy</a> for data-handling details.</p>
-      </details>
-      <details>
-        <summary>Where can I get more help or read the terms?</summary>
-        <p>Visit <a href="support.html">Support</a> to contact the developer. The <a href="terms.html">Terms of Use</a>, <a href="privacy.html">Privacy Policy</a> and <a href="changelog.html">update notes</a> are available without signing in.</p>
+        <summary>Do I need an account or bank connection?</summary>
+        <p>No. Budget stores your spending records on your devices. You don’t need a Budget account or a bank connection. Read the <a href="privacy.html">Privacy Policy</a> for details about widgets, Watch, shortcuts and feedback.</p>
       </details>
     </section>
-    <p><a class="button button-secondary" href="support.html">Contact support</a></p>
+    <p class="contact-link"><a class="button button-secondary" href="support.html">Contact support</a></p>
   </main>
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>© 2026 MEDET TLEUGABYLULY LIMITED.</p>
-      <nav class="footer-links" aria-label="Legal and support">
-        <a href="faq.html">FAQ</a>
+      <p>© 2026 MEDET TLEUGABYLULY LIMITED</p>
+      <nav class="footer-links" aria-label="Support and legal">
+        <a href="faq.html" aria-current="page">FAQ</a>
         <a href="support.html">Support</a>
-        <a href="privacy.html">Privacy policy</a>
-        <a href="terms.html">Terms of use</a>
-        <a href="changelog.html">Updates</a>
+        <a href="changelog.html">What’s new</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
       </nav>
     </div>
   </footer>
